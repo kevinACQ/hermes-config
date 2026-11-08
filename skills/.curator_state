@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/Users/kevin/.hermes/logs/curator/20261101-001937",
-  "last_run_at": "2026-11-01T00:19:37.530685+00:00",
-  "last_run_duration_seconds": 0.487853,
+  "last_report_path": "/Users/kevin/.hermes/logs/curator/20261108-005234",
+  "last_run_at": "2026-11-08T00:52:34.760608+00:00",
+  "last_run_duration_seconds": 0.62144,
   "last_run_summary": "auto: no changes; llm: skipped (no candidates)",
   "last_run_summary_shown_at": null,
   "paused": false,
-  "run_count": 21
+  "run_count": 22
 }
